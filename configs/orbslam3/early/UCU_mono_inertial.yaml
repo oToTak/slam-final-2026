@@ -1,0 +1,69 @@
+%YAML:1.0
+# ORB-SLAM3 Monocular-Inertial — UCU SLAM Dataset v1, RealSense D435 color camera.
+# Intrinsics: Kalibr (calibration/calibration.yaml of ucu-slam-dataset), NOT the manufacturer values.
+File.version: "1.0"
+
+Camera.type: "PinHole"
+
+Camera1.fx: 601.1733383650345
+Camera1.fy: 600.2663647399592
+Camera1.cx: 314.0164516341506
+Camera1.cy: 250.039444021504
+
+Camera1.k1: 0.139268662386042
+Camera1.k2: -0.30741279731381366
+Camera1.p1: 0.0007272799549728076
+Camera1.p2: 0.0006655761403425819
+
+Camera.width: 640
+Camera.height: 480
+Camera.fps: 30
+# 0: BGR, 1: RGB  (export_tum.py saves PNG in RGB order; cv::imread returns BGR -> ORB-SLAM3 converts using this flag)
+Camera.RGB: 1
+
+#--------------------------------------------------------------------------------------------
+# IMU — Phidgets Spatial 1042 @ 125 Hz
+#--------------------------------------------------------------------------------------------
+# T_b_c1 = pose of camera in IMU (body) frame, i.e. transforms points camera -> IMU.
+# Taken from Kalibr T_ic (cam0 to imu0), calibration/raw/results-imucam.txt.
+# NOTE: this is the INVERSE of T_base_color in calibration.yaml (that one equals Kalibr T_cam_imu).
+IMU.T_b_c1: !!opencv-matrix
+   rows: 4
+   cols: 4
+   dt: f
+   data: [-0.9993405708,  0.0279487231,  0.0231795686,  0.0496746712,
+           0.0232085203,  0.0007119016,  0.9997303925,  0.0036884442,
+           0.0279246864,  0.9996091046, -0.0013600806, -0.0504146570,
+           0.0, 0.0, 0.0, 1.0]
+
+IMU.InsertKFsWhenLost: 0
+
+# allan_variance_ros values (sequence A2). If IMU initialisation fails or drifts,
+# inflate x5-x10 (static Allan values are usually too optimistic on a moving robot).
+IMU.NoiseGyro: 4.491777211520533e-04   # rad/s/sqrt(Hz)
+IMU.NoiseAcc: 2.046311532059803e-03    # m/s^2/sqrt(Hz)
+IMU.GyroWalk: 1.4932100720276404e-05   # rad/s^2/sqrt(Hz)
+IMU.AccWalk: 3.2793722442857696e-05    # m/s^3/sqrt(Hz)
+IMU.Frequency: 125.0
+#--------------------------------------------------------------------------------------------
+# ORB Parameters (same as TUM1.yaml; outdoor 640x480 -> 1000-1500 features)
+#--------------------------------------------------------------------------------------------
+ORBextractor.nFeatures: 1250
+ORBextractor.scaleFactor: 1.2
+ORBextractor.nLevels: 8
+ORBextractor.iniThFAST: 20
+ORBextractor.minThFAST: 7
+
+#--------------------------------------------------------------------------------------------
+# Viewer Parameters
+#--------------------------------------------------------------------------------------------
+Viewer.KeyFrameSize: 0.05
+Viewer.KeyFrameLineWidth: 1.0
+Viewer.GraphLineWidth: 0.9
+Viewer.PointSize: 2.0
+Viewer.CameraSize: 0.08
+Viewer.CameraLineWidth: 3.0
+Viewer.ViewpointX: 0.0
+Viewer.ViewpointY: -0.7
+Viewer.ViewpointZ: -3.5
+Viewer.ViewpointF: 500.0
