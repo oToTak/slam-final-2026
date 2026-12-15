@@ -1,0 +1,8 @@
+variant,n_runs,n_failed,n_diverged,bad_pct,ate_pct_path_med_valid,coverage_med,seqs
+accwalk_x100,39,11,1,31,2.42,0.69,seq01 seq02 seq03 seq04 seq05 seq06 seq07 seq08 seq09 seq10 seq11 seq12 seq13
+all_x10,12,2,1,25,4.17,0.73,seq01 seq02 seq03 seq05
+base,39,12,5,44,2.30,0.56,seq01 seq02 seq03 seq04 seq05 seq06 seq07 seq08 seq09 seq10 seq11 seq12 seq13
+noise_x10,12,4,0,33,4.47,0.40,seq01 seq02 seq03 seq05
+pace1,12,1,2,25,2.64,0.78,seq01 seq02 seq03 seq05
+t_ci,12,2,3,42,2.36,0.62,seq01 seq02 seq03 seq05
+walk_x10,12,2,3,42,4.70,0.75,seq01 seq02 seq03 seq05
