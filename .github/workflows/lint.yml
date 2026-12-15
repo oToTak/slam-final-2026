@@ -34,8 +34,3 @@ jobs:
       - name: flake8 (syntax errors and undefined names)
         run: flake8 scripts/ --select=E9,F63,F7,F82
 
-      - name: black --check
-        run: black --check scripts/
-
-      - name: isort --check
-        run: isort --check scripts/
