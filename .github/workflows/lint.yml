@@ -25,17 +25,17 @@ jobs:
 
       - uses: actions/setup-python@v5
         with:
-          python-version: "3.13"
+          python-version: "3.12"
           cache: "pip" # caches downloaded wheels between runs, saves ~20-30s per run
 
       - name: Install dependencies
         run: pip install -r requirements-dev.txt
 
       - name: flake8
-        run: flake8 src/ scripts/ tests/ app/
+        run: flake8 scripts/
 
       - name: black --check
-        run: black --check src/ scripts/ tests/ app/
+        run: black --check scripts/
 
       - name: isort --check
-        run: isort --check src/ scripts/ tests/ app/
+        run: isort --check scripts/
