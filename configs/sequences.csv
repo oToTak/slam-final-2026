@@ -1,0 +1,14 @@
+seq,name,environment,lighting,direction,topology,elevation,base_seq
+seq01,Church loop,campus,day,forward,small_loop,flat,
+seq02,Medium loop,campus,day,forward,medium_loop,flat,
+seq03,Medium loop - reverse,campus,day,reverse,medium_loop,flat,seq02
+seq04,Figure-eight,campus,day,forward,figure_eight,flat,
+seq05,Figure-eight - twilight,campus,twilight,forward,figure_eight,flat,seq04
+seq06,Medium loop,park,day,forward,medium_loop,flat,
+seq07,Medium loop - reverse,park,day,reverse,medium_loop,flat,seq06
+seq08,Medium loop - twilight,park,twilight,forward,medium_loop,flat,seq06
+seq09,Loop with elevation,park,day,forward,loop,elevation,
+seq10,Figure-eight,park,day,forward,figure_eight,flat,
+seq11,Linear A-B,linear,day,forward,linear,flat,
+seq12,Linear B-A,linear,day,reverse,linear,flat,seq11
+seq13,Linear A-B - twilight,linear,twilight,forward,linear,flat,seq11
