@@ -1,4 +1,5 @@
 # docs/proposal/
 
-Put your compiled proposal PDF here (`proposal.pdf`) — the `.tex` source only if you
-want it version-controlled too, a PDF alone is enough.
+Прийнятий пропоузал. `source/` — LaTeX (XeLaTeX + Biber), синк з Overleaf.
+
+TODO: покласти сюди скомпільований `proposal.pdf`.

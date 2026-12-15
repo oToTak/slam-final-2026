@@ -3,24 +3,22 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "wine-origin"
+name = "ucu-slam-benchmark"
 version = "0.1.0"
-description = "Wine cultivar classification example project (course template)"
+description = "Benchmark of SLAM methods on UCU Campus SLAM Dataset v1"
 requires-python = ">=3.11"
 readme = "README.md"
 license = { text = "MIT" }
 
-[tool.setuptools.packages.find]
-where = ["src"]
 
 [tool.black]
 line-length = 100
-target-version = ["py313"]
+target-version = ["py312"]
 
 [tool.isort]
 profile = "black"
 line_length = 100
 
 [tool.pytest.ini_options]
-testpaths = ["tests"]
+testpaths = ["scripts"]
 addopts = "-ra"
