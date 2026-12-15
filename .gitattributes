@@ -1,0 +1,16 @@
+  # Shell/Python scripts run in WSL: always LF (CONVENTIONS.md section 1)
+  *.sh text eol=lf
+  *.py text eol=lf
+  *.txt text eol=lf
+  *.conf text eol=lf
+
+  # Windows launchers must keep CRLF
+  *.bat text eol=crlf
+
+  # Method configs and scripts keep LF line endings (also on Windows checkouts)
+  configs/dso/** text eol=lf
+  configs/openvins/** text eol=lf
+  configs/orbslam3/** text eol=lf
+  scripts/dso/** text eol=lf
+  scripts/openvins/** text eol=lf
+  scripts/orbslam3/** text eol=lf
