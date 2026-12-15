@@ -1,0 +1,249 @@
+host,method,mode,dataset,seq,run,n_matched,n_possible,drift50_m,drift100_m,n_seg50,n_seg100,max_gap_s,n_poses,note
+Teodor,dpvo,mono,tum,fr1_xyz,1,796,798,,,0,0,0.041,798,
+Teodor,dpvo,mono,ucu,seq01,1,217,218,2.351,1.734,165,113,0.067,6532,
+Teodor,dpvo,mono,ucu,seq01,2,217,218,3.227,2.820,165,113,0.067,6532,
+Teodor,dpvo,mono,ucu,seq01,3,217,218,2.645,2.109,165,113,0.067,6532,
+Teodor,dpvo,mono,ucu,seq02,1,339,339,9.620,10.050,294,241,96.370,10159,
+Teodor,dpvo,mono,ucu,seq02,2,339,339,9.607,10.024,294,241,96.370,10159,
+StarDestroyer,dpvo,mono,ucu,seq02,3,339,339,9.775,10.285,294,241,96.370,10159,
+StarDestroyer,dpvo,mono,ucu,seq03,1,336,338,8.583,9.916,284,234,0.133,10064,
+StarDestroyer,dpvo,mono,ucu,seq03,2,336,338,9.200,11.029,284,234,0.133,10064,
+StarDestroyer,dpvo,mono,ucu,seq03,3,336,338,9.488,11.342,284,234,0.133,10064,
+StarDestroyer,dpvo,mono,ucu,seq04,1,425,425,10.017,13.199,371,319,0.100,12741,
+StarDestroyer,dpvo,mono,ucu,seq04,2,425,425,8.606,11.099,371,319,0.100,12741,
+StarDestroyer,dpvo,mono,ucu,seq04,3,425,425,8.842,11.381,371,319,0.100,12741,
+StarDestroyer,dpvo,mono,ucu,seq05,1,424,424,14.278,19.442,372,322,0.367,12672,
+StarDestroyer,dpvo,mono,ucu,seq05,2,424,424,17.894,25.249,372,322,0.367,12672,
+StarDestroyer,dpvo,mono,ucu,seq05,3,424,424,15.675,22.377,372,322,0.367,12672,
+StarDestroyer,dpvo,mono,ucu,seq06,1,626,627,4.607,6.593,574,527,210.954,18745,
+StarDestroyer,dpvo,mono,ucu,seq06,2,626,627,4.200,5.778,574,527,210.954,18745,
+StarDestroyer,dpvo,mono,ucu,seq06,3,626,627,4.227,5.744,574,527,210.954,18745,
+StarDestroyer,dpvo,mono,ucu,seq07,1,616,619,3.148,5.073,563,510,76.355,18524,
+StarDestroyer,dpvo,mono,ucu,seq07,2,616,619,3.758,5.971,563,510,76.355,18524,
+StarDestroyer,dpvo,mono,ucu,seq07,3,616,619,5.559,9.182,563,510,76.355,18524,
+StarDestroyer,dpvo,mono,ucu,seq08,1,623,623,30.557,51.965,572,522,0.167,18667,
+StarDestroyer,dpvo,mono,ucu,seq08,2,623,623,21.126,33.306,572,522,0.167,18667,
+StarDestroyer,dpvo,mono,ucu,seq08,3,623,623,38.355,66.496,572,522,0.167,18667,
+StarDestroyer,dpvo,mono,ucu,seq09,1,393,395,9.160,13.756,343,294,57.175,11819,
+StarDestroyer,dpvo,mono,ucu,seq09,2,393,395,7.452,10.431,343,294,57.175,11819,
+StarDestroyer,dpvo,mono,ucu,seq09,3,393,395,8.664,12.703,343,294,57.175,11819,
+StarDestroyer,dpvo,mono,ucu,seq10,1,651,653,6.829,10.070,595,544,0.334,19524,
+StarDestroyer,dpvo,mono,ucu,seq10,2,651,653,7.031,10.982,595,544,0.334,19524,
+StarDestroyer,dpvo,mono,ucu,seq10,3,651,653,7.028,10.267,595,544,0.334,19524,
+StarDestroyer,dpvo,mono,ucu,seq11,1,344,344,6.242,6.246,304,255,0.100,10308,
+StarDestroyer,dpvo,mono,ucu,seq11,2,344,344,6.272,6.269,304,255,0.100,10308,
+StarDestroyer,dpvo,mono,ucu,seq11,3,344,344,6.263,6.252,304,255,0.100,10308,
+StarDestroyer,dpvo,mono,ucu,seq12,1,364,364,5.924,6.719,313,266,0.167,10908,
+StarDestroyer,dpvo,mono,ucu,seq12,2,364,364,6.184,7.090,313,266,0.167,10908,
+StarDestroyer,dpvo,mono,ucu,seq12,3,364,364,5.895,6.780,313,266,0.167,10908,
+StarDestroyer,dpvo,mono,ucu,seq13,1,357,358,52.350,91.582,307,256,19.114,10699,
+StarDestroyer,dpvo,mono,ucu,seq13,2,357,358,19.959,25.057,307,256,19.114,10699,
+StarDestroyer,dpvo,mono,ucu,seq13,3,357,358,51.900,92.346,307,256,19.114,10699,
+StarDestroyer,dpvslam,mono,ucu,seq01,1,217,218,2.401,1.787,165,113,0.067,6532,
+StarDestroyer,dpvslam,mono,ucu,seq01,2,217,218,2.647,1.971,165,113,0.067,6532,
+StarDestroyer,dpvslam,mono,ucu,seq01,3,217,218,3.057,2.641,165,113,0.067,6532,
+StarDestroyer,dpvslam,mono,ucu,seq02,1,339,339,8.660,8.455,294,241,96.370,10159,
+StarDestroyer,dpvslam,mono,ucu,seq02,2,339,339,8.617,8.428,294,241,96.370,10159,
+StarDestroyer,dpvslam,mono,ucu,seq02,3,339,339,9.119,9.328,294,241,96.370,10159,
+StarDestroyer,dpvslam,mono,ucu,seq03,1,336,338,11.010,12.936,284,234,0.133,10064,
+StarDestroyer,dpvslam,mono,ucu,seq03,2,336,338,8.642,10.267,284,234,0.133,10064,
+StarDestroyer,dpvslam,mono,ucu,seq03,3,336,338,9.110,10.648,284,234,0.133,10064,
+StarDestroyer,dpvslam,mono,ucu,seq04,1,425,425,8.254,10.697,371,319,0.100,12741,
+StarDestroyer,dpvslam,mono,ucu,seq04,2,425,425,7.961,10.019,371,319,0.100,12741,
+StarDestroyer,dpvslam,mono,ucu,seq04,3,425,425,10.236,13.612,371,319,0.100,12741,
+StarDestroyer,dpvslam,mono,ucu,seq05,1,424,424,18.775,26.458,372,322,0.367,12672,
+StarDestroyer,dpvslam,mono,ucu,seq05,2,424,424,17.747,25.365,372,322,0.367,12672,
+StarDestroyer,dpvslam,mono,ucu,seq05,3,424,424,18.338,25.824,372,322,0.367,12672,
+StarDestroyer,dpvslam,mono,ucu,seq06,1,626,627,9.406,15.541,574,527,210.954,18745,
+StarDestroyer,dpvslam,mono,ucu,seq06,2,626,627,4.944,7.172,574,527,210.954,18745,
+StarDestroyer,dpvslam,mono,ucu,seq06,3,626,627,5.414,7.639,574,527,210.954,18745,
+StarDestroyer,dpvslam,mono,ucu,seq07,1,616,619,7.781,12.215,563,510,76.355,18524,
+StarDestroyer,dpvslam,mono,ucu,seq07,2,616,619,6.826,11.125,563,510,76.355,18524,
+StarDestroyer,dpvslam,mono,ucu,seq07,3,616,619,5.092,8.205,563,510,76.355,18524,
+StarDestroyer,dpvslam,mono,ucu,seq08,1,623,623,40.083,69.647,572,522,0.167,18667,
+StarDestroyer,dpvslam,mono,ucu,seq08,2,623,623,17.199,24.221,572,522,0.167,18667,
+StarDestroyer,dpvslam,mono,ucu,seq08,3,623,623,21.946,39.200,572,522,0.167,18667,
+StarDestroyer,dpvslam,mono,ucu,seq09,1,393,395,7.468,10.471,343,294,57.175,11819,
+StarDestroyer,dpvslam,mono,ucu,seq09,2,393,395,6.534,8.521,343,294,57.175,11819,
+StarDestroyer,dpvslam,mono,ucu,seq09,3,393,395,7.324,10.146,343,294,57.175,11819,
+StarDestroyer,dpvslam,mono,ucu,seq10,1,651,653,10.441,17.649,595,544,0.334,19524,
+StarDestroyer,dpvslam,mono,ucu,seq10,2,651,653,8.906,14.810,595,544,0.334,19524,
+StarDestroyer,dpvslam,mono,ucu,seq10,3,651,653,9.112,15.264,595,544,0.334,19524,
+StarDestroyer,dpvslam,mono,ucu,seq11,1,344,344,6.175,6.097,304,255,0.100,10308,
+StarDestroyer,dpvslam,mono,ucu,seq11,2,344,344,6.237,6.245,304,255,0.100,10308,
+StarDestroyer,dpvslam,mono,ucu,seq11,3,344,344,6.313,6.284,304,255,0.100,10308,
+StarDestroyer,dpvslam,mono,ucu,seq12,1,364,364,6.244,7.282,313,266,0.167,10908,
+StarDestroyer,dpvslam,mono,ucu,seq12,2,364,364,5.763,6.552,313,266,0.167,10908,
+StarDestroyer,dpvslam,mono,ucu,seq12,3,364,364,5.927,6.870,313,266,0.167,10908,
+StarDestroyer,dpvslam,mono,ucu,seq13,1,357,358,3.180,4.037,307,256,19.114,10699,
+StarDestroyer,dpvslam,mono,ucu,seq13,2,357,358,7.730,8.260,307,256,19.114,10699,
+StarDestroyer,dpvslam,mono,ucu,seq13,3,357,358,19.777,32.695,307,256,19.114,10699,
+StarDestroyer,dso,mono,ucu,seq01,1,217,218,2.241,2.273,165,113,0.267,6525,
+StarDestroyer,dso,mono,ucu,seq01,2,217,218,1.982,1.435,165,113,0.267,6525,
+StarDestroyer,dso,mono,ucu,seq01,3,217,218,2.700,2.807,165,113,0.267,6525,
+StarDestroyer,dso,mono,ucu,seq02,1,339,339,8.186,7.824,294,241,96.570,10153,
+StarDestroyer,dso,mono,ucu,seq02,2,339,339,7.962,7.552,294,241,96.570,10153,
+StarDestroyer,dso,mono,ucu,seq02,3,339,339,8.161,7.731,294,241,96.570,10153,
+StarDestroyer,dso,mono,ucu,seq03,1,334,338,39.285,53.720,282,232,0.234,10006,
+StarDestroyer,dso,mono,ucu,seq03,2,334,338,6.314,7.253,282,232,0.234,10006,
+StarDestroyer,dso,mono,ucu,seq03,3,332,338,6.140,6.920,280,230,0.300,9972,
+StarDestroyer,dso,mono,ucu,seq04,1,425,425,4.761,5.507,371,319,0.567,12725,
+StarDestroyer,dso,mono,ucu,seq04,2,425,425,6.303,8.208,371,319,0.567,12725,
+StarDestroyer,dso,mono,ucu,seq04,3,425,425,4.790,5.581,371,319,0.567,12725,
+StarDestroyer,dso,mono,ucu,seq05,1,49,424,,,0,0,1.167,1448,log matches /tracking (is )?lost|lost tracking|tracking failed/; ATE matched 49/424 timestamps
+StarDestroyer,dso,mono,ucu,seq05,2,49,424,,,0,0,1.167,1448,log matches /tracking (is )?lost|lost tracking|tracking failed/; ATE matched 49/424 timestamps
+StarDestroyer,dso,mono,ucu,seq05,3,49,424,,,0,0,1.167,1448,log matches /tracking (is )?lost|lost tracking|tracking failed/; ATE matched 49/424 timestamps
+StarDestroyer,dso,mono,ucu,seq06,1,624,627,9.474,14.196,572,525,0.267,18696,
+StarDestroyer,dso,mono,ucu,seq06,2,624,627,8.591,12.696,572,525,0.267,18696,
+StarDestroyer,dso,mono,ucu,seq06,3,622,627,5.861,7.595,570,523,0.267,18640,
+StarDestroyer,dso,mono,ucu,seq07,1,609,619,8.622,13.217,556,503,0.234,18288,
+StarDestroyer,dso,mono,ucu,seq07,2,609,619,9.757,15.822,556,503,0.234,18289,
+StarDestroyer,dso,mono,ucu,seq07,3,608,619,8.711,13.261,555,502,0.234,18277,
+StarDestroyer,dso,mono,ucu,seq08,1,47,623,,,0,0,0.367,1391,log matches /tracking (is )?lost|lost tracking|tracking failed/; ATE matched 47/623 timestamps
+StarDestroyer,dso,mono,ucu,seq08,2,54,623,2.340,,4,0,0.334,1591,log matches /tracking (is )?lost|lost tracking|tracking failed/; ATE matched 54/623 timestamps
+StarDestroyer,dso,mono,ucu,seq08,3,54,623,15.504,,4,0,0.334,1577,log matches /tracking (is )?lost|lost tracking|tracking failed/; ATE matched 54/623 timestamps
+StarDestroyer,dso,mono,ucu,seq09,1,386,395,12.958,21.497,336,287,0.267,11597,
+StarDestroyer,dso,mono,ucu,seq09,2,387,395,25.366,42.406,337,288,0.234,11613,
+StarDestroyer,dso,mono,ucu,seq09,3,386,395,14.825,24.762,336,287,0.234,11576,
+StarDestroyer,dso,mono,ucu,seq10,1,651,653,9.856,14.577,595,544,0.334,19518,
+StarDestroyer,dso,mono,ucu,seq10,2,651,653,10.713,15.967,595,544,0.334,19518,
+StarDestroyer,dso,mono,ucu,seq10,3,651,653,11.505,17.538,595,544,0.334,19518,
+StarDestroyer,dso,mono,ucu,seq11,1,343,344,6.898,7.501,303,254,0.234,10302,
+StarDestroyer,dso,mono,ucu,seq11,2,343,344,6.682,6.859,303,254,0.234,10302,
+StarDestroyer,dso,mono,ucu,seq11,3,343,344,7.574,8.261,303,254,0.234,10302,
+StarDestroyer,dso,mono,ucu,seq12,1,356,364,5.523,6.491,305,258,0.234,10672,
+StarDestroyer,dso,mono,ucu,seq12,2,356,364,6.136,7.115,305,258,0.234,10653,
+StarDestroyer,dso,mono,ucu,seq12,3,357,364,5.847,7.308,306,259,0.234,10680,
+StarDestroyer,dso,mono,ucu,seq13,1,54,358,1.503,,2,0,19.314,1619,log matches /tracking (is )?lost|lost tracking|tracking failed/; ATE matched 54/358 timestamps
+StarDestroyer,dso,mono,ucu,seq13,2,185,358,41.062,55.203,133,82,19.314,5518,log matches /tracking (is )?lost|lost tracking|tracking failed/; ATE matched 185/358 timestamps
+StarDestroyer,dso,mono,ucu,seq13,3,56,358,2.668,,4,0,19.314,1669,log matches /tracking (is )?lost|lost tracking|tracking failed/; ATE matched 56/358 timestamps
+StarDestroyer,openvins,mono_inertial,ucu,seq01,1,215,218,24.424,28.342,163,111,0.067,6468,
+StarDestroyer,openvins,mono_inertial,ucu,seq01,2,215,218,23.668,26.886,163,111,0.067,6468,
+StarDestroyer,openvins,mono_inertial,ucu,seq01,3,215,218,21.342,24.993,163,111,0.067,6468,
+StarDestroyer,openvins,mono_inertial,ucu,seq02,1,337,339,35.620,47.542,292,239,0.100,10094,
+StarDestroyer,openvins,mono_inertial,ucu,seq02,2,337,339,35.630,47.512,292,239,0.100,10094,
+StarDestroyer,openvins,mono_inertial,ucu,seq02,3,337,339,16.088,19.999,292,239,0.100,10094,
+StarDestroyer,openvins,mono_inertial,ucu,seq03,1,333,338,74310.287,141110.495,281,231,0.133,9995,
+StarDestroyer,openvins,mono_inertial,ucu,seq03,2,333,338,74254.958,140993.447,281,231,0.133,9995,
+StarDestroyer,openvins,mono_inertial,ucu,seq03,3,333,338,74259.463,141003.065,281,231,0.133,9995,
+StarDestroyer,openvins,mono_inertial,ucu,seq04,1,423,425,16813.713,27645.616,369,317,0.100,12677,
+StarDestroyer,openvins,mono_inertial,ucu,seq04,2,423,425,6515.807,10566.157,369,317,0.100,12677,
+StarDestroyer,openvins,mono_inertial,ucu,seq04,3,423,425,21864.283,38663.176,369,317,0.100,12677,
+StarDestroyer,openvins,mono_inertial,ucu,seq05,1,421,424,83792.317,166403.064,369,319,0.067,12596,
+StarDestroyer,openvins,mono_inertial,ucu,seq05,2,421,424,83794.666,166407.293,369,319,0.067,12596,
+StarDestroyer,openvins,mono_inertial,ucu,seq05,3,421,424,83796.353,166410.328,369,319,0.067,12596,
+StarDestroyer,openvins,mono_inertial,ucu,seq06,1,239,627,17913.246,32086.971,185,131,0.133,7153,ATE matched 239/627 timestamps
+StarDestroyer,openvins,mono_inertial,ucu,seq06,2,624,627,27963.195,52990.416,572,525,0.133,18686,
+StarDestroyer,openvins,mono_inertial,ucu,seq06,3,624,627,142417.126,272554.812,572,525,0.133,18686,
+StarDestroyer,openvins,mono_inertial,ucu,seq07,1,200,619,27083.408,48146.089,151,100,0.167,6016,ATE matched 200/619 timestamps
+StarDestroyer,openvins,mono_inertial,ucu,seq07,2,200,619,27083.408,48146.089,151,100,0.167,6015,ATE matched 200/619 timestamps
+StarDestroyer,openvins,mono_inertial,ucu,seq07,3,448,619,140817.828,268634.637,396,347,0.167,13474,ATE matched 448/619 timestamps
+StarDestroyer,openvins,mono_inertial,ucu,seq08,1,621,623,166215.469,323860.744,570,520,0.167,18609,
+StarDestroyer,openvins,mono_inertial,ucu,seq08,2,621,623,166522.347,324955.396,570,520,0.167,18609,
+StarDestroyer,openvins,mono_inertial,ucu,seq08,3,621,623,166867.903,325470.587,570,520,0.167,18609,
+StarDestroyer,openvins,mono_inertial,ucu,seq09,1,391,395,29842.164,54963.111,341,292,0.133,11752,
+StarDestroyer,openvins,mono_inertial,ucu,seq09,2,391,395,12371.526,23513.306,341,292,0.133,11752,
+StarDestroyer,openvins,mono_inertial,ucu,seq09,3,391,395,14042.945,27710.824,341,292,0.133,11752,
+StarDestroyer,openvins,mono_inertial,ucu,seq10,1,649,653,22413.407,43947.309,593,542,0.100,19445,
+StarDestroyer,openvins,mono_inertial,ucu,seq10,2,599,653,20987.673,41426.979,547,497,0.100,17934,
+StarDestroyer,openvins,mono_inertial,ucu,seq10,3,649,653,21260.555,41632.844,593,542,0.100,19445,
+StarDestroyer,openvins,mono_inertial,ucu,seq11,1,118,344,17628.116,30109.273,67,20,0.067,3542,ATE matched 118/344 timestamps
+StarDestroyer,openvins,mono_inertial,ucu,seq11,2,118,344,17626.396,30106.339,67,20,0.067,3542,ATE matched 118/344 timestamps
+StarDestroyer,openvins,mono_inertial,ucu,seq11,3,118,344,17627.863,30108.848,67,20,0.067,3541,ATE matched 118/344 timestamps
+StarDestroyer,openvins,mono_inertial,ucu,seq12,1,362,364,14.306,23.314,311,264,0.167,10838,
+StarDestroyer,openvins,mono_inertial,ucu,seq12,2,362,364,14.306,23.314,311,264,0.167,10838,
+StarDestroyer,openvins,mono_inertial,ucu,seq12,3,362,364,14.410,23.773,311,264,0.167,10838,
+StarDestroyer,openvins,mono_inertial,ucu,seq13,1,355,358,88457.714,173590.725,305,254,0.133,10639,
+StarDestroyer,openvins,mono_inertial,ucu,seq13,2,355,358,83429.972,160355.987,305,254,0.133,10639,
+StarDestroyer,openvins,mono_inertial,ucu,seq13,3,355,358,88353.249,173409.520,305,254,0.133,10639,
+StarDestroyer,orbslam3,mono,ucu,seq01,1,216,218,3.534,4.028,164,112,0.067,6498,
+StarDestroyer,orbslam3,mono,ucu,seq01,2,216,218,5.490,6.002,164,112,0.067,6498,
+StarDestroyer,orbslam3,mono,ucu,seq01,3,199,218,2.127,2.180,147,95,0.067,5985,
+StarDestroyer,orbslam3,mono,ucu,seq02,1,319,339,7.303,7.431,275,220,0.100,9561,
+StarDestroyer,orbslam3,mono,ucu,seq02,2,319,339,7.577,8.039,275,220,0.100,9563,
+StarDestroyer,orbslam3,mono,ucu,seq02,3,319,339,7.388,7.663,275,220,0.100,9564,
+StarDestroyer,orbslam3,mono,ucu,seq03,1,82,338,1.567,,29,0,0.133,2459,ATE matched 82/338 timestamps
+StarDestroyer,orbslam3,mono,ucu,seq03,2,82,338,1.550,,29,0,0.133,2457,ATE matched 82/338 timestamps
+StarDestroyer,orbslam3,mono,ucu,seq03,3,126,338,3.690,1.592,76,27,0.133,3772,ATE matched 126/338 timestamps
+StarDestroyer,orbslam3,mono,ucu,seq04,1,159,425,3.552,3.537,109,54,0.067,4760,ATE matched 159/425 timestamps
+StarDestroyer,orbslam3,mono,ucu,seq04,2,159,425,4.005,4.041,109,54,0.067,4748,ATE matched 159/425 timestamps
+StarDestroyer,orbslam3,mono,ucu,seq04,3,159,425,3.886,3.867,109,54,0.067,4762,ATE matched 159/425 timestamps
+StarDestroyer,orbslam3,mono,ucu,seq05,1,129,424,11.301,4.621,77,46,166.821,3829,ATE matched 129/424 timestamps
+StarDestroyer,orbslam3,mono,ucu,seq05,2,127,424,14.711,2.491,75,46,168.056,3791,ATE matched 127/424 timestamps
+StarDestroyer,orbslam3,mono,ucu,seq05,3,130,424,10.398,2.264,78,46,165.154,3879,ATE matched 130/424 timestamps
+StarDestroyer,orbslam3,mono,ucu,seq06,1,439,627,5.163,7.935,387,340,0.100,13144,ATE matched 439/627 timestamps
+StarDestroyer,orbslam3,mono,ucu,seq06,2,425,627,6.470,10.362,373,326,0.067,12753,ATE matched 425/627 timestamps
+StarDestroyer,orbslam3,mono,ucu,seq06,3,439,627,5.070,7.702,387,340,0.100,13144,ATE matched 439/627 timestamps
+StarDestroyer,orbslam3,mono,ucu,seq07,1,561,619,2.937,4.206,508,455,0.100,16877,
+StarDestroyer,orbslam3,mono,ucu,seq07,2,561,619,3.104,4.797,508,455,0.100,16877,
+StarDestroyer,orbslam3,mono,ucu,seq07,3,561,619,3.459,4.828,508,455,0.100,16877,
+StarDestroyer,orbslam3,mono,ucu,seq08,1,169,623,5.518,6.850,118,67,0.067,5079,ATE matched 169/623 timestamps
+StarDestroyer,orbslam3,mono,ucu,seq08,2,153,623,5.518,7.332,102,51,0.067,4584,ATE matched 153/623 timestamps
+StarDestroyer,orbslam3,mono,ucu,seq08,3,165,623,2.792,3.677,114,63,0.067,4944,ATE matched 165/623 timestamps
+StarDestroyer,orbslam3,mono,ucu,seq09,1,212,395,4.060,4.186,157,111,0.234,6383,ATE matched 212/395 timestamps
+StarDestroyer,orbslam3,mono,ucu,seq09,2,211,395,4.401,4.626,157,111,0.634,6345,ATE matched 211/395 timestamps
+StarDestroyer,orbslam3,mono,ucu,seq09,3,210,395,4.212,4.319,155,109,0.067,6321,ATE matched 210/395 timestamps
+StarDestroyer,orbslam3,mono,ucu,seq10,1,394,653,2.516,3.022,340,289,0.100,11808,ATE matched 394/653 timestamps
+StarDestroyer,orbslam3,mono,ucu,seq10,2,394,653,2.431,2.741,340,289,0.100,11809,ATE matched 394/653 timestamps
+StarDestroyer,orbslam3,mono,ucu,seq10,3,394,653,2.869,3.693,340,289,0.100,11809,ATE matched 394/653 timestamps
+StarDestroyer,orbslam3,mono,ucu,seq11,1,335,344,6.176,6.945,295,246,0.100,10051,
+StarDestroyer,orbslam3,mono,ucu,seq11,2,335,344,6.546,7.768,295,246,0.100,10051,
+StarDestroyer,orbslam3,mono,ucu,seq11,3,335,344,6.318,7.161,295,246,0.100,10051,
+StarDestroyer,orbslam3,mono,ucu,seq12,1,283,364,7.470,8.637,234,187,0.067,8484,ATE matched 283/364 timestamps
+StarDestroyer,orbslam3,mono,ucu,seq12,2,350,364,9.132,12.313,299,252,0.067,10492,
+StarDestroyer,orbslam3,mono,ucu,seq12,3,350,364,8.309,11.015,299,252,0.067,10492,
+StarDestroyer,orbslam3,mono,ucu,seq13,1,46,358,,,0,0,0.067,1366,ATE matched 46/358 timestamps
+StarDestroyer,orbslam3,mono,ucu,seq13,2,57,358,1.109,,5,0,0.067,1695,ATE matched 57/358 timestamps
+StarDestroyer,orbslam3,mono,ucu,seq13,3,81,358,1.529,,29,0,0.067,2426,ATE matched 81/358 timestamps
+StarDestroyer,orbslam3,mono_inertial,ucu,seq01,1,164,218,6.157,9.203,112,60,0.067,4930,ATE matched 164/218 timestamps
+StarDestroyer,orbslam3,mono_inertial,ucu,seq01,2,159,218,5.813,6.439,107,55,0.067,4779,ATE matched 159/218 timestamps
+StarDestroyer,orbslam3,mono_inertial,ucu,seq01,3,160,218,3.458,4.812,108,56,0.067,4796,ATE matched 160/218 timestamps
+StarDestroyer,orbslam3,mono_inertial,ucu,seq02,1,305,339,7.323,8.069,260,207,0.100,9145,ATE matched 305/339 timestamps
+StarDestroyer,orbslam3,mono_inertial,ucu,seq02,2,281,339,20.852,32.613,236,183,0.100,8434,ATE matched 281/339 timestamps
+StarDestroyer,orbslam3,mono_inertial,ucu,seq02,3,272,339,14.297,16.671,227,174,0.100,8147,ATE matched 272/339 timestamps
+StarDestroyer,orbslam3,mono_inertial,ucu,seq03,1,335,338,4029.580,6141.186,283,233,0.133,10042,
+StarDestroyer,orbslam3,mono_inertial,ucu,seq03,2,335,338,4046.909,6335.583,283,233,0.133,10042,
+StarDestroyer,orbslam3,mono_inertial,ucu,seq03,3,335,338,5191.429,7820.931,283,233,0.133,10042,
+StarDestroyer,orbslam3,mono_inertial,ucu,seq04,1,369,425,8.681,13.770,315,263,0.067,11058,ATE matched 369/425 timestamps
+StarDestroyer,orbslam3,mono_inertial,ucu,seq04,2,284,425,8.224,8.765,230,178,0.067,8510,ATE matched 284/425 timestamps
+StarDestroyer,orbslam3,mono_inertial,ucu,seq04,3,254,425,4.108,4.276,200,148,0.067,7613,ATE matched 254/425 timestamps
+StarDestroyer,orbslam3,mono_inertial,ucu,seq05,1,,,,,0,0,,0,log matches /tracking (is )?lost|lost tracking|tracking failed/; full failure: FileNotFoundError: [Errno 2] No such file or directory: '/home/calc/slam-data/results/orbslam3/mono_inertial/ucu/seq05/traj_run1.txt'
+StarDestroyer,orbslam3,mono_inertial,ucu,seq05,2,,,,,0,0,,0,log matches /tracking (is )?lost|lost tracking|tracking failed/; full failure: FileNotFoundError: [Errno 2] No such file or directory: '/home/calc/slam-data/results/orbslam3/mono_inertial/ucu/seq05/traj_run2.txt'
+StarDestroyer,orbslam3,mono_inertial,ucu,seq05,3,,,,,0,0,,0,log matches /tracking (is )?lost|lost tracking|tracking failed/; full failure: FileNotFoundError: [Errno 2] No such file or directory: '/home/calc/slam-data/results/orbslam3/mono_inertial/ucu/seq05/traj_run3.txt'
+StarDestroyer,orbslam3,mono_inertial,ucu,seq06,1,356,627,25.371,48.830,304,257,0.067,10673,ATE matched 356/627 timestamps
+StarDestroyer,orbslam3,mono_inertial,ucu,seq06,2,591,627,1563.064,2608.596,539,492,0.100,17706,
+StarDestroyer,orbslam3,mono_inertial,ucu,seq06,3,569,627,6.903,11.419,517,470,0.100,17051,
+StarDestroyer,orbslam3,mono_inertial,ucu,seq07,1,551,619,12.741,22.211,498,445,0.100,16581,ATE matched 551/619 timestamps
+StarDestroyer,orbslam3,mono_inertial,ucu,seq07,2,,,,,0,0,,0,full failure: FileNotFoundError: [Errno 2] No such file or directory: '/home/calc/slam-data/results/orbslam3/mono_inertial/ucu/seq07/traj_run2.txt'
+StarDestroyer,orbslam3,mono_inertial,ucu,seq07,3,551,619,173.553,203.538,498,445,0.100,16581,ATE matched 551/619 timestamps
+StarDestroyer,orbslam3,mono_inertial,ucu,seq08,1,,,,,0,0,,0,log matches /tracking (is )?lost|lost tracking|tracking failed/; full failure: FileNotFoundError: [Errno 2] No such file or directory: '/home/calc/slam-data/results/orbslam3/mono_inertial/ucu/seq08/traj_run1.txt'
+StarDestroyer,orbslam3,mono_inertial,ucu,seq08,2,,,,,0,0,,0,full failure: FileNotFoundError: [Errno 2] No such file or directory: '/home/calc/slam-data/results/orbslam3/mono_inertial/ucu/seq08/traj_run2.txt'
+StarDestroyer,orbslam3,mono_inertial,ucu,seq08,3,92,623,8.200,,40,0,0.067,2759,ATE matched 92/623 timestamps
+StarDestroyer,orbslam3,mono_inertial,ucu,seq09,1,,,,,0,0,,0,log matches /tracking (is )?lost|lost tracking|tracking failed/; full failure: FileNotFoundError: [Errno 2] No such file or directory: '/home/calc/slam-data/results/orbslam3/mono_inertial/ucu/seq09/traj_run1.txt'
+StarDestroyer,orbslam3,mono_inertial,ucu,seq09,2,175,395,6.060,7.869,125,76,0.067,5256,ATE matched 175/395 timestamps
+StarDestroyer,orbslam3,mono_inertial,ucu,seq09,3,263,395,16.616,27.063,213,164,0.067,7880,ATE matched 263/395 timestamps
+StarDestroyer,orbslam3,mono_inertial,ucu,seq10,1,567,653,7.428,11.628,511,460,0.100,16968,ATE matched 567/653 timestamps
+StarDestroyer,orbslam3,mono_inertial,ucu,seq10,2,578,653,10.671,17.788,522,471,0.100,17300,ATE matched 578/653 timestamps
+StarDestroyer,orbslam3,mono_inertial,ucu,seq10,3,484,653,27.595,52.919,428,377,0.100,14497,ATE matched 484/653 timestamps
+StarDestroyer,orbslam3,mono_inertial,ucu,seq11,1,32,344,,,0,0,0.033,982,ATE matched 32/344 timestamps
+StarDestroyer,orbslam3,mono_inertial,ucu,seq11,2,127,344,13.849,24.662,87,38,0.067,3830,ATE matched 127/344 timestamps
+StarDestroyer,orbslam3,mono_inertial,ucu,seq11,3,124,344,58.802,114.942,84,35,0.067,3718,ATE matched 124/344 timestamps
+StarDestroyer,orbslam3,mono_inertial,ucu,seq12,1,,,,,0,0,0.033,62,full failure: RuntimeError: only 2 timestamps matched within 0.02 s
+StarDestroyer,orbslam3,mono_inertial,ucu,seq12,2,,,,,0,0,0.033,37,full failure: RuntimeError: only 1 timestamps matched within 0.02 s
+StarDestroyer,orbslam3,mono_inertial,ucu,seq12,3,,,,,0,0,0.033,60,full failure: RuntimeError: only 2 timestamps matched within 0.02 s
+StarDestroyer,orbslam3,mono_inertial,ucu,seq13,1,146,358,24.236,47.414,96,45,0.067,4351,ATE matched 146/358 timestamps
+StarDestroyer,orbslam3,mono_inertial,ucu,seq13,2,123,358,319.895,502.948,73,22,0.067,3694,ATE matched 123/358 timestamps
+StarDestroyer,orbslam3,mono_inertial,ucu,seq13,3,342,358,213.046,231.701,292,241,0.067,10249,
+StarDestroyer,wheel_odom,odom,ucu,seq01,1,217,218,40.251,44.584,165,113,0.067,6531,
+StarDestroyer,wheel_odom,odom,ucu,seq02,1,339,339,44.208,50.296,294,241,0.100,10153,
+StarDestroyer,wheel_odom,odom,ucu,seq03,1,336,338,56.557,69.043,284,234,0.133,10063,
+StarDestroyer,wheel_odom,odom,ucu,seq04,1,425,425,43.393,54.822,371,319,0.100,12741,
+StarDestroyer,wheel_odom,odom,ucu,seq05,1,424,424,42.770,53.925,372,322,0.367,12671,
+StarDestroyer,wheel_odom,odom,ucu,seq06,1,626,627,52.594,79.048,574,527,0.367,18744,
+StarDestroyer,wheel_odom,odom,ucu,seq07,1,616,619,53.423,95.683,563,510,0.167,18523,
+StarDestroyer,wheel_odom,odom,ucu,seq08,1,623,623,52.907,79.352,572,522,0.167,18667,
+StarDestroyer,wheel_odom,odom,ucu,seq09,1,393,395,49.557,79.225,343,294,0.133,11817,
+StarDestroyer,wheel_odom,odom,ucu,seq10,1,651,653,57.447,90.644,595,544,0.334,19523,
+StarDestroyer,wheel_odom,odom,ucu,seq11,1,344,344,56.274,104.441,304,255,0.100,10307,
+StarDestroyer,wheel_odom,odom,ucu,seq12,1,364,364,57.909,107.446,313,266,0.167,10904,
+StarDestroyer,wheel_odom,odom,ucu,seq13,1,357,358,60.532,113.943,307,256,0.133,10698,

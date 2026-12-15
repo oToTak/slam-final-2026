@@ -1,0 +1,10 @@
+method: dpvslam
+mode: mono
+dataset: ucu
+seq: seq11
+run: 3
+commit: bbcdf3d5cbb40a61e0676b85c0eac4fff37b2969
+config: configs/dpvo/calib_ucu.txt
+coverage: 1.00
+tracking_lost: false
+notes: "DPV-SLAM = DPVO 0ac95b6 + proximity loop closure (cfg LOOP_CLOSURE=True), classic image-retrieval loop closure NOT used, config/default.yaml, stride=1, 10308 frames. host=StarDestroyer. NVIDIA GeForce RTX 3060; wall 966s (10.7 fps); VRAM peak 2438 MiB total used (base 1052), torch alloc 996 / reserved 1310 MiB; RAM peak 1714 MiB. Loop closure: BACKEND_THRESH=64.0 MAX_EDGE_AGE=1000 GLOBAL_OPT_FREQ=15; 0 loop-edge batches (0 edges), 0 global BA calls (0s of 966s); 412 keyframes kept; BA failures swallowed by DPVO: 0."

@@ -1,0 +1,10 @@
+method: orbslam3
+mode: mono
+dataset: ucu
+seq: seq01
+run: 3
+commit: e4f6df959da6b878dca56a3afefd96a11229766e
+config: configs/orbslam3/UCU_mono.yaml
+coverage: 0.92
+tracking_lost: false
+notes: "ORB-SLAM3 4452a3c (-std=c++17), Pangolin v0.9.1, viewer off, pace=0, stride 1, wall 98s incl. vocabulary load. ORB3_STATS frames=6532 ever_ok=1 state_hist=0:1,1:101,2:6340,3:90 track_s=55.302406058999992 wall_s=94.714045080999995 host=StarDestroyer. 5985 of 6532 frames have a pose (raw 5985, unmatched 0, duplicate-frame 0, malformed 0); missing frames are NOT interpolated."
