@@ -1,0 +1,92 @@
+method,mode,paradigm,seq,environment,lighting,direction,path_m,n_runs,n_valid,n_failed,n_diverged,ate_med,ate_min,ate_max,ate_pct_path,coverage_med,coverage_time_med,drift50_med,drift100_med,path_src
+orbslam3,mono,feature-based,seq01,campus,day,forward,208,3,3,0,0,2.794,1.456,4.284,1.34,0.99,0.99,3.534,4.028,gnss_gt
+orbslam3,mono,feature-based,seq02,campus,day,forward,304,3,3,0,0,5.384,5.270,5.668,1.77,0.94,0.73,7.388,7.663,gnss_gt
+orbslam3,mono,feature-based,seq03,campus,day,reverse,316,3,3,0,0,1.955,1.949,2.726,0.62,0.24,0.24,1.567,1.592,gnss_gt
+orbslam3,mono,feature-based,seq04,campus,day,forward,404,3,3,0,0,2.340,2.145,2.418,0.58,0.37,0.37,3.886,3.867,gnss_gt
+orbslam3,mono,feature-based,seq05,campus,twilight,forward,403,3,3,0,0,4.553,3.181,4.636,1.13,0.30,0.70,11.301,2.491,gnss_gt
+orbslam3,mono,feature-based,seq06,park,day,forward,600,3,3,0,0,5.147,4.800,6.846,0.86,0.70,0.52,5.163,7.935,gnss_gt
+orbslam3,mono,feature-based,seq07,park,day,reverse,594,3,3,0,0,3.361,2.815,3.555,0.57,0.91,0.81,3.104,4.797,gnss_gt
+orbslam3,mono,feature-based,seq08,park,twilight,forward,606,3,3,0,0,4.206,2.216,4.244,0.69,0.26,0.26,5.518,6.850,gnss_gt
+orbslam3,mono,feature-based,seq09,park,day,forward,375,3,3,0,0,2.640,2.524,2.790,0.70,0.54,0.47,4.212,4.319,gnss_gt
+orbslam3,mono,feature-based,seq10,park,day,forward,626,3,3,0,0,1.974,1.708,2.521,0.32,0.60,0.60,2.516,3.022,gnss_gt
+orbslam3,mono,feature-based,seq11,linear,day,forward,345,3,3,0,0,4.903,4.750,5.259,1.42,0.98,0.98,6.318,7.161,gnss_gt
+orbslam3,mono,feature-based,seq12,linear,day,reverse,357,3,3,0,0,7.261,5.294,8.158,2.04,0.96,0.96,8.309,11.015,gnss_gt
+orbslam3,mono,feature-based,seq13,linear,twilight,forward,347,3,3,0,0,0.878,0.750,2.598,0.25,0.16,0.15,1.319,,gnss_gt
+orbslam3,mono_inertial,feature-based VIO (optimisation),seq01,campus,day,forward,208,3,3,0,0,3.591,2.404,4.576,1.73,0.73,0.73,5.813,6.439,gnss_gt
+orbslam3,mono_inertial,feature-based VIO (optimisation),seq02,campus,day,forward,304,3,3,0,0,10.523,5.232,21.470,3.46,0.83,0.65,14.297,16.671,gnss_gt
+orbslam3,mono_inertial,feature-based VIO (optimisation),seq03,campus,day,reverse,316,3,0,0,3,,,,,1.00,1.00,,,gnss_gt
+orbslam3,mono_inertial,feature-based VIO (optimisation),seq04,campus,day,forward,404,3,3,0,0,6.484,2.871,10.966,1.60,0.67,0.67,8.224,8.765,gnss_gt
+orbslam3,mono_inertial,feature-based VIO (optimisation),seq05,campus,twilight,forward,403,3,0,3,0,,,,,0.00,0.00,,,gnss_gt
+orbslam3,mono_inertial,feature-based VIO (optimisation),seq06,park,day,forward,600,3,2,0,1,24.441,8.650,40.232,4.08,0.91,0.68,16.137,30.124,gnss_gt
+orbslam3,mono_inertial,feature-based VIO (optimisation),seq07,park,day,reverse,594,3,2,1,0,103.910,13.025,194.795,17.50,0.90,0.80,93.147,112.875,gnss_gt
+orbslam3,mono_inertial,feature-based VIO (optimisation),seq08,park,twilight,forward,606,3,1,2,0,4.487,4.487,4.487,0.74,0.00,0.00,8.200,,gnss_gt
+orbslam3,mono_inertial,feature-based VIO (optimisation),seq09,park,day,forward,375,3,2,1,0,10.276,4.430,16.122,2.74,0.44,0.39,11.338,17.466,gnss_gt
+orbslam3,mono_inertial,feature-based VIO (optimisation),seq10,park,day,forward,626,3,3,0,0,19.903,8.608,53.776,3.18,0.87,0.87,10.671,17.788,gnss_gt
+orbslam3,mono_inertial,feature-based VIO (optimisation),seq11,linear,day,forward,345,3,3,0,0,10.614,1.217,46.494,3.08,0.36,0.36,36.325,69.802,gnss_gt
+orbslam3,mono_inertial,feature-based VIO (optimisation),seq12,linear,day,reverse,357,3,0,3,0,,,,,0.01,0.01,,,gnss_gt
+orbslam3,mono_inertial,feature-based VIO (optimisation),seq13,linear,twilight,forward,347,3,2,0,1,93.531,20.258,166.803,26.97,0.41,0.39,118.641,139.558,gnss_gt
+dso,mono,direct,seq01,campus,day,forward,208,3,3,0,0,1.541,1.142,1.909,0.74,1.00,1.00,2.241,2.273,gnss_gt
+dso,mono,direct,seq02,campus,day,forward,304,3,3,0,0,5.425,5.423,5.498,1.78,1.00,1.00,8.161,7.731,gnss_gt
+dso,mono,direct,seq03,campus,day,reverse,316,3,3,0,0,4.455,4.211,33.216,1.41,0.99,0.99,6.314,7.253,gnss_gt
+dso,mono,direct,seq04,campus,day,forward,404,3,3,0,0,3.807,3.408,4.976,0.94,1.00,1.00,4.790,5.581,gnss_gt
+dso,mono,direct,seq05,campus,twilight,forward,403,3,3,0,0,0.455,0.436,0.463,0.11,0.11,0.12,,,gnss_gt
+dso,mono,direct,seq06,park,day,forward,600,3,3,0,0,13.378,5.966,14.991,2.23,1.00,0.75,8.591,12.696,gnss_gt
+dso,mono,direct,seq07,park,day,reverse,594,3,3,0,0,12.265,12.118,15.066,2.07,0.99,0.88,8.711,13.261,gnss_gt
+dso,mono,direct,seq08,park,twilight,forward,606,3,3,0,0,4.971,0.925,5.202,0.82,0.08,0.09,8.922,,gnss_gt
+dso,mono,direct,seq09,park,day,forward,375,3,3,0,0,17.366,15.364,31.178,4.63,0.98,0.86,14.825,24.762,gnss_gt
+dso,mono,direct,seq10,park,day,forward,626,3,3,0,0,15.184,14.795,17.286,2.43,1.00,1.00,10.713,15.967,gnss_gt
+dso,mono,direct,seq11,linear,day,forward,345,3,3,0,0,4.915,4.523,5.389,1.42,1.00,1.00,6.898,7.501,gnss_gt
+dso,mono,direct,seq12,linear,day,reverse,357,3,3,0,0,4.254,3.832,4.491,1.19,0.98,0.98,5.847,7.115,gnss_gt
+dso,mono,direct,seq13,linear,twilight,forward,347,3,3,0,0,1.182,0.802,27.447,0.34,0.16,0.20,2.668,55.203,gnss_gt
+dpvo,mono,learning-based VO,seq01,campus,day,forward,208,3,3,0,0,1.738,1.372,2.272,0.84,1.00,1.00,2.645,2.109,gnss_gt
+dpvo,mono,learning-based VO,seq02,campus,day,forward,304,3,3,0,0,6.476,6.470,6.600,2.13,1.00,1.00,9.620,10.050,gnss_gt
+dpvo,mono,learning-based VO,seq03,campus,day,reverse,316,3,3,0,0,6.957,6.500,7.322,2.20,1.00,1.00,9.200,11.029,gnss_gt
+dpvo,mono,learning-based VO,seq04,campus,day,forward,404,3,3,0,0,7.039,6.796,7.989,1.74,1.00,1.00,8.842,11.381,gnss_gt
+dpvo,mono,learning-based VO,seq05,campus,twilight,forward,403,3,3,0,0,13.289,11.567,14.794,3.30,1.00,1.00,15.675,22.377,gnss_gt
+dpvo,mono,learning-based VO,seq06,park,day,forward,600,3,3,0,0,4.428,4.284,5.701,0.74,1.00,1.00,4.227,5.778,gnss_gt
+dpvo,mono,learning-based VO,seq07,park,day,reverse,594,3,3,0,0,5.764,4.716,9.513,0.97,1.00,1.00,3.758,5.971,gnss_gt
+dpvo,mono,learning-based VO,seq08,park,twilight,forward,606,3,3,0,0,54.882,36.298,63.328,9.06,1.00,1.00,30.557,51.965,gnss_gt
+dpvo,mono,learning-based VO,seq09,park,day,forward,375,3,3,0,0,8.903,7.341,9.788,2.37,1.00,1.00,8.664,12.703,gnss_gt
+dpvo,mono,learning-based VO,seq10,park,day,forward,626,3,3,0,0,11.638,11.480,12.907,1.86,1.00,1.00,7.028,10.267,gnss_gt
+dpvo,mono,learning-based VO,seq11,linear,day,forward,345,3,3,0,0,4.577,4.572,4.578,1.33,1.00,1.00,6.263,6.252,gnss_gt
+dpvo,mono,learning-based VO,seq12,linear,day,reverse,357,3,3,0,0,4.038,4.000,4.285,1.13,1.00,1.00,5.924,6.780,gnss_gt
+dpvo,mono,learning-based VO,seq13,linear,twilight,forward,347,3,3,0,0,63.387,17.139,64.297,18.28,1.00,1.00,51.900,91.582,gnss_gt
+dpvslam,mono,learning-based SLAM,seq01,campus,day,forward,208,3,3,0,0,1.641,1.465,2.093,0.79,1.00,1.00,2.647,1.971,gnss_gt
+dpvslam,mono,learning-based SLAM,seq02,campus,day,forward,304,3,3,0,0,5.768,5.753,6.149,1.90,1.00,1.00,8.660,8.455,gnss_gt
+dpvslam,mono,learning-based SLAM,seq03,campus,day,reverse,316,3,3,0,0,6.818,6.556,8.355,2.16,1.00,1.00,9.110,10.648,gnss_gt
+dpvslam,mono,learning-based SLAM,seq04,campus,day,forward,404,3,3,0,0,6.739,6.669,8.354,1.67,1.00,1.00,8.254,10.697,gnss_gt
+dpvslam,mono,learning-based SLAM,seq05,campus,twilight,forward,403,3,3,0,0,15.456,15.281,15.807,3.84,1.00,1.00,18.338,25.824,gnss_gt
+dpvslam,mono,learning-based SLAM,seq06,park,day,forward,600,3,3,0,0,5.190,4.375,13.353,0.87,1.00,1.00,5.414,7.639,gnss_gt
+dpvslam,mono,learning-based SLAM,seq07,park,day,reverse,594,3,3,0,0,10.872,8.012,11.056,1.83,1.00,1.00,6.826,11.125,gnss_gt
+dpvslam,mono,learning-based SLAM,seq08,park,twilight,forward,606,3,3,0,0,38.383,27.374,64.836,6.34,1.00,1.00,21.946,39.200,gnss_gt
+dpvslam,mono,learning-based SLAM,seq09,park,day,forward,375,3,3,0,0,6.891,5.753,7.256,1.84,1.00,1.00,7.324,10.146,gnss_gt
+dpvslam,mono,learning-based SLAM,seq10,park,day,forward,626,3,3,0,0,18.063,17.725,20.227,2.89,1.00,1.00,9.112,15.264,gnss_gt
+dpvslam,mono,learning-based SLAM,seq11,linear,day,forward,345,3,3,0,0,4.556,4.475,4.604,1.32,1.00,1.00,6.237,6.245,gnss_gt
+dpvslam,mono,learning-based SLAM,seq12,linear,day,reverse,357,3,3,0,0,4.088,3.848,4.440,1.15,1.00,1.00,5.927,6.870,gnss_gt
+dpvslam,mono,learning-based SLAM,seq13,linear,twilight,forward,347,3,3,0,0,6.103,2.382,19.059,1.76,1.00,1.00,7.730,8.260,gnss_gt
+openvins,mono_inertial,filter-based VIO,seq01,campus,day,forward,208,3,3,0,0,15.282,15.138,16.026,7.35,0.99,0.99,23.668,26.886,gnss_gt
+openvins,mono_inertial,filter-based VIO,seq02,campus,day,forward,304,3,3,0,0,29.834,13.289,29.857,9.81,0.99,0.77,35.620,47.512,gnss_gt
+openvins,mono_inertial,filter-based VIO,seq03,campus,day,reverse,316,3,0,0,3,,,,,0.99,0.99,,,gnss_gt
+openvins,mono_inertial,filter-based VIO,seq04,campus,day,forward,404,3,0,0,3,,,,,0.99,0.99,,,gnss_gt
+openvins,mono_inertial,filter-based VIO,seq05,campus,twilight,forward,403,3,0,0,3,,,,,0.99,0.99,,,gnss_gt
+openvins,mono_inertial,filter-based VIO,seq06,park,day,forward,600,3,0,0,3,,,,,1.00,0.75,,,gnss_gt
+openvins,mono_inertial,filter-based VIO,seq07,park,day,reverse,594,3,0,0,3,,,,,0.32,0.29,,,gnss_gt
+openvins,mono_inertial,filter-based VIO,seq08,park,twilight,forward,606,3,0,0,3,,,,,1.00,1.00,,,gnss_gt
+openvins,mono_inertial,filter-based VIO,seq09,park,day,forward,375,3,0,0,3,,,,,0.99,0.87,,,gnss_gt
+openvins,mono_inertial,filter-based VIO,seq10,park,day,forward,626,3,0,0,3,,,,,1.00,1.00,,,gnss_gt
+openvins,mono_inertial,filter-based VIO,seq11,linear,day,forward,345,3,0,0,3,,,,,0.34,0.34,,,gnss_gt
+openvins,mono_inertial,filter-based VIO,seq12,linear,day,reverse,357,3,3,0,0,13.792,13.792,14.339,3.87,0.99,0.99,14.306,23.314,gnss_gt
+openvins,mono_inertial,filter-based VIO,seq13,linear,twilight,forward,347,3,0,0,3,,,,,0.99,0.94,,,gnss_gt
+wheel_odom,odom,baseline (no camera),seq01,campus,day,forward,208,1,1,0,0,24.257,24.257,24.257,11.67,1.00,1.00,40.251,44.584,gnss_gt
+wheel_odom,odom,baseline (no camera),seq02,campus,day,forward,304,1,1,0,0,33.214,33.214,33.214,10.92,1.00,0.78,44.208,50.296,gnss_gt
+wheel_odom,odom,baseline (no camera),seq03,campus,day,reverse,316,1,1,0,0,42.608,42.608,42.608,13.48,1.00,1.00,56.557,69.043,gnss_gt
+wheel_odom,odom,baseline (no camera),seq04,campus,day,forward,404,1,1,0,0,31.186,31.186,31.186,7.71,1.00,1.00,43.393,54.822,gnss_gt
+wheel_odom,odom,baseline (no camera),seq05,campus,twilight,forward,403,1,1,0,0,30.334,30.334,30.334,7.53,1.00,1.00,42.770,53.925,gnss_gt
+wheel_odom,odom,baseline (no camera),seq06,park,day,forward,600,1,1,0,0,60.103,60.103,60.103,10.02,1.00,0.75,52.594,79.048,gnss_gt
+wheel_odom,odom,baseline (no camera),seq07,park,day,reverse,594,1,1,0,0,102.665,102.665,102.665,17.29,1.00,0.89,53.423,95.683,gnss_gt
+wheel_odom,odom,baseline (no camera),seq08,park,twilight,forward,606,1,1,0,0,60.857,60.857,60.857,10.05,1.00,1.00,52.907,79.352,gnss_gt
+wheel_odom,odom,baseline (no camera),seq09,park,day,forward,375,1,1,0,0,61.908,61.908,61.908,16.51,1.00,0.87,49.557,79.225,gnss_gt
+wheel_odom,odom,baseline (no camera),seq10,park,day,forward,626,1,1,0,0,80.233,80.233,80.233,12.81,1.00,1.00,57.447,90.644,gnss_gt
+wheel_odom,odom,baseline (no camera),seq11,linear,day,forward,345,1,1,0,0,91.833,91.833,91.833,26.61,1.00,1.00,56.274,104.441,gnss_gt
+wheel_odom,odom,baseline (no camera),seq12,linear,day,reverse,357,1,1,0,0,103.061,103.061,103.061,28.89,1.00,1.00,57.909,107.446,gnss_gt
+wheel_odom,odom,baseline (no camera),seq13,linear,twilight,forward,347,1,1,0,0,101.462,101.462,101.462,29.25,1.00,0.95,60.532,113.943,gnss_gt

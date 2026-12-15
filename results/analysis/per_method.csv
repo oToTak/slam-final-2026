@@ -1,0 +1,43 @@
+method,mode,paradigm,group,n_seqs,n_runs,valid_pct,n_failed,n_diverged,ate_pct_path_med,coverage_med,drift100_med
+orbslam3,mono,feature-based,all,13,39,100,0,0,0.70,0.60,4.558
+orbslam3,mono,feature-based,campus,5,15,100,0,0,1.13,0.37,3.867
+orbslam3,mono,feature-based,park,5,15,100,0,0,0.69,0.60,4.797
+orbslam3,mono,feature-based,linear,3,9,100,0,0,1.42,0.96,9.088
+orbslam3,mono,feature-based,day,10,30,100,0,0,0.78,0.81,4.558
+orbslam3,mono,feature-based,twilight,3,9,100,0,0,0.69,0.26,4.670
+orbslam3,mono_inertial,feature-based VIO (optimisation),all,13,39,62,10,5,3.13,0.67,17.788
+orbslam3,mono_inertial,feature-based VIO (optimisation),campus,5,15,60,3,3,1.73,0.73,8.765
+orbslam3,mono_inertial,feature-based VIO (optimisation),park,5,15,67,4,1,3.18,0.87,23.956
+orbslam3,mono_inertial,feature-based VIO (optimisation),linear,3,9,56,3,1,15.02,0.36,104.680
+orbslam3,mono_inertial,feature-based VIO (optimisation),day,10,30,70,5,4,3.13,0.78,17.627
+orbslam3,mono_inertial,feature-based VIO (optimisation),twilight,3,9,33,5,1,13.85,0.00,139.558
+dso,mono,direct,all,13,39,100,0,0,1.41,0.99,7.731
+dso,mono,direct,campus,5,15,100,0,0,0.94,1.00,6.417
+dso,mono,direct,park,5,15,100,0,0,2.23,0.99,14.614
+dso,mono,direct,linear,3,9,100,0,0,1.19,0.98,7.501
+dso,mono,direct,day,10,30,100,0,0,1.60,1.00,7.616
+dso,mono,direct,twilight,3,9,100,0,0,0.34,0.11,55.203
+dpvo,mono,learning-based VO,all,13,39,100,0,0,1.86,1.00,10.267
+dpvo,mono,learning-based VO,campus,5,15,100,0,0,2.13,1.00,11.029
+dpvo,mono,learning-based VO,park,5,15,100,0,0,1.86,1.00,10.267
+dpvo,mono,learning-based VO,linear,3,9,100,0,0,1.33,1.00,6.780
+dpvo,mono,learning-based VO,day,10,30,100,0,0,1.53,1.00,8.415
+dpvo,mono,learning-based VO,twilight,3,9,100,0,0,9.06,1.00,51.965
+dpvslam,mono,learning-based SLAM,all,13,39,100,0,0,1.83,1.00,10.146
+dpvslam,mono,learning-based SLAM,campus,5,15,100,0,0,1.90,1.00,10.648
+dpvslam,mono,learning-based SLAM,park,5,15,100,0,0,1.84,1.00,11.125
+dpvslam,mono,learning-based SLAM,linear,3,9,100,0,0,1.32,1.00,6.870
+dpvslam,mono,learning-based SLAM,day,10,30,100,0,0,1.75,1.00,9.300
+dpvslam,mono,learning-based SLAM,twilight,3,9,100,0,0,3.84,1.00,25.824
+openvins,mono_inertial,filter-based VIO,all,13,39,23,0,30,7.35,0.99,26.886
+openvins,mono_inertial,filter-based VIO,campus,5,15,40,0,9,8.58,0.99,37.199
+openvins,mono_inertial,filter-based VIO,park,5,15,0,0,15,,1.00,
+openvins,mono_inertial,filter-based VIO,linear,3,9,33,0,6,3.87,0.99,23.314
+openvins,mono_inertial,filter-based VIO,day,10,30,30,0,21,7.35,0.99,26.886
+openvins,mono_inertial,filter-based VIO,twilight,3,9,0,0,9,,0.99,
+wheel_odom,odom,baseline (no camera),all,13,13,100,0,0,12.81,1.00,79.225
+wheel_odom,odom,baseline (no camera),campus,5,5,100,0,0,10.92,1.00,53.925
+wheel_odom,odom,baseline (no camera),park,5,5,100,0,0,12.81,1.00,79.352
+wheel_odom,odom,baseline (no camera),linear,3,3,100,0,0,28.89,1.00,107.446
+wheel_odom,odom,baseline (no camera),day,10,10,100,0,0,13.15,1.00,79.136
+wheel_odom,odom,baseline (no camera),twilight,3,3,100,0,0,10.05,1.00,79.352
